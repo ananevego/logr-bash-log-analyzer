@@ -1,0 +1,7 @@
+reports/
+*.log
+cron.log
+.DS_Store
+.idea/
+.vscode/
+*.swp
